@@ -16,3 +16,5 @@ Dune: Part Three | 29.12.2026: | 15:00
 Dune: Part Three | 29.12.2026: | 19:00
 Dune: Part Three | 30.12.2026: | 15:00
 Dune: Part Three | 30.12.2026: | 19:00
+Dune: Part Three | 31.12.2026: | 10:30
+Dune: Part Three | 31.12.2026: | 14:30
